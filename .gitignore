@@ -1,2 +1,18 @@
-.env
+# Node.js dependencias
 node_modules/
+
+#Logs
+logs
+*.logs
+npm-debug.log*
+
+#OS files
+.DS_Store
+
+#Build output
+dist/
+build/
+
+# Environment files
+.env
+.env.*
